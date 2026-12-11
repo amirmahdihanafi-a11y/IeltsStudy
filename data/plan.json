@@ -1,0 +1,986 @@
+[
+  {
+    "day": 1,
+    "topic": "Urban mobility",
+    "task": 1,
+    "academic": "Line graph",
+    "general": "Formal letter",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 2,
+    "topic": "Work and learning",
+    "task": 2,
+    "academic": "Opinion essay",
+    "general": "Opinion essay",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 3,
+    "topic": "Green spaces",
+    "task": 1,
+    "academic": "Bar chart",
+    "general": "Semi-formal letter",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 4,
+    "topic": "Digital habits",
+    "task": 2,
+    "academic": "Discussion essay",
+    "general": "Discussion essay",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 5,
+    "topic": "Food and farming",
+    "task": 1,
+    "academic": "Pie chart",
+    "general": "Informal letter",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 6,
+    "topic": "Arts and culture",
+    "task": 2,
+    "academic": "Advantages and disadvantages",
+    "general": "Advantages and disadvantages",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 7,
+    "topic": "Community life",
+    "task": 1,
+    "academic": "Table",
+    "general": "Formal letter",
+    "part": 0,
+    "mock": true,
+    "review": "weekly",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ],
+    "mockAcademic": "Table",
+    "mockGeneral": "Formal letter",
+    "mockEssay": "Problem and solution"
+  },
+  {
+    "day": 8,
+    "topic": "Energy",
+    "task": 2,
+    "academic": "Problem and solution",
+    "general": "Problem and solution",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 9,
+    "topic": "Housing",
+    "task": 1,
+    "academic": "Map",
+    "general": "Semi-formal letter",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 10,
+    "topic": "Tourism",
+    "task": 2,
+    "academic": "Two-part question",
+    "general": "Two-part question",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 11,
+    "topic": "Health",
+    "task": 1,
+    "academic": "Process",
+    "general": "Informal letter",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 12,
+    "topic": "Libraries",
+    "task": 2,
+    "academic": "Opinion essay",
+    "general": "Opinion essay",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 13,
+    "topic": "Public spending",
+    "task": 1,
+    "academic": "Line graph",
+    "general": "Formal letter",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 14,
+    "topic": "Family",
+    "task": 2,
+    "academic": "Discussion essay",
+    "general": "Discussion essay",
+    "part": 0,
+    "mock": true,
+    "review": "weekly",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ],
+    "mockAcademic": "Line graph",
+    "mockGeneral": "Formal letter",
+    "mockEssay": "Discussion essay"
+  },
+  {
+    "day": 15,
+    "topic": "Language",
+    "task": 1,
+    "academic": "Bar chart",
+    "general": "Semi-formal letter",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 16,
+    "topic": "Shopping",
+    "task": 2,
+    "academic": "Advantages and disadvantages",
+    "general": "Advantages and disadvantages",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 17,
+    "topic": "Water",
+    "task": 1,
+    "academic": "Pie chart",
+    "general": "Informal letter",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 18,
+    "topic": "Sport",
+    "task": 2,
+    "academic": "Problem and solution",
+    "general": "Problem and solution",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 19,
+    "topic": "Childhood",
+    "task": 1,
+    "academic": "Table",
+    "general": "Formal letter",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 20,
+    "topic": "Education",
+    "task": 2,
+    "academic": "Two-part question",
+    "general": "Two-part question",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 21,
+    "topic": "Technology",
+    "task": 1,
+    "academic": "Map",
+    "general": "Semi-formal letter",
+    "part": 0,
+    "mock": true,
+    "review": "weekly",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ],
+    "mockAcademic": "Map",
+    "mockGeneral": "Semi-formal letter",
+    "mockEssay": "Opinion essay"
+  },
+  {
+    "day": 22,
+    "topic": "Transport",
+    "task": 2,
+    "academic": "Opinion essay",
+    "general": "Opinion essay",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 23,
+    "topic": "Nature",
+    "task": 1,
+    "academic": "Process",
+    "general": "Informal letter",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 24,
+    "topic": "Jobs",
+    "task": 2,
+    "academic": "Discussion essay",
+    "general": "Discussion essay",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 25,
+    "topic": "Media",
+    "task": 1,
+    "academic": "Line graph",
+    "general": "Formal letter",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 26,
+    "topic": "Travel",
+    "task": 2,
+    "academic": "Advantages and disadvantages",
+    "general": "Advantages and disadvantages",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 27,
+    "topic": "Architecture",
+    "task": 1,
+    "academic": "Bar chart",
+    "general": "Semi-formal letter",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 28,
+    "topic": "Traditions",
+    "task": 2,
+    "academic": "Problem and solution",
+    "general": "Problem and solution",
+    "part": 0,
+    "mock": true,
+    "review": "weekly",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ],
+    "mockAcademic": "Bar chart",
+    "mockGeneral": "Semi-formal letter",
+    "mockEssay": "Problem and solution"
+  },
+  {
+    "day": 29,
+    "topic": "Science",
+    "task": 1,
+    "academic": "Pie chart",
+    "general": "Informal letter",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 30,
+    "topic": "Cities",
+    "task": 2,
+    "academic": "Two-part question",
+    "general": "Two-part question",
+    "part": 3,
+    "mock": false,
+    "review": "milestone",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 31,
+    "topic": "Urban mobility",
+    "task": 1,
+    "academic": "Table",
+    "general": "Formal letter",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 32,
+    "topic": "Work and learning",
+    "task": 2,
+    "academic": "Opinion essay",
+    "general": "Opinion essay",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 33,
+    "topic": "Green spaces",
+    "task": 1,
+    "academic": "Map",
+    "general": "Semi-formal letter",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 34,
+    "topic": "Digital habits",
+    "task": 2,
+    "academic": "Discussion essay",
+    "general": "Discussion essay",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 35,
+    "topic": "Food and farming",
+    "task": 1,
+    "academic": "Process",
+    "general": "Informal letter",
+    "part": 0,
+    "mock": true,
+    "review": "weekly",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ],
+    "mockAcademic": "Process",
+    "mockGeneral": "Informal letter",
+    "mockEssay": "Problem and solution"
+  },
+  {
+    "day": 36,
+    "topic": "Arts and culture",
+    "task": 2,
+    "academic": "Advantages and disadvantages",
+    "general": "Advantages and disadvantages",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 37,
+    "topic": "Community life",
+    "task": 1,
+    "academic": "Line graph",
+    "general": "Formal letter",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 38,
+    "topic": "Energy",
+    "task": 2,
+    "academic": "Problem and solution",
+    "general": "Problem and solution",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 39,
+    "topic": "Housing",
+    "task": 1,
+    "academic": "Bar chart",
+    "general": "Semi-formal letter",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 40,
+    "topic": "Tourism",
+    "task": 2,
+    "academic": "Two-part question",
+    "general": "Two-part question",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 41,
+    "topic": "Health",
+    "task": 1,
+    "academic": "Pie chart",
+    "general": "Informal letter",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 42,
+    "topic": "Libraries",
+    "task": 2,
+    "academic": "Opinion essay",
+    "general": "Opinion essay",
+    "part": 0,
+    "mock": true,
+    "review": "weekly",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ],
+    "mockAcademic": "Pie chart",
+    "mockGeneral": "Informal letter",
+    "mockEssay": "Opinion essay"
+  },
+  {
+    "day": 43,
+    "topic": "Public spending",
+    "task": 1,
+    "academic": "Table",
+    "general": "Formal letter",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 44,
+    "topic": "Family",
+    "task": 2,
+    "academic": "Discussion essay",
+    "general": "Discussion essay",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 45,
+    "topic": "Language",
+    "task": 1,
+    "academic": "Map",
+    "general": "Semi-formal letter",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 46,
+    "topic": "Shopping",
+    "task": 2,
+    "academic": "Advantages and disadvantages",
+    "general": "Advantages and disadvantages",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 47,
+    "topic": "Water",
+    "task": 1,
+    "academic": "Process",
+    "general": "Informal letter",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 48,
+    "topic": "Sport",
+    "task": 2,
+    "academic": "Problem and solution",
+    "general": "Problem and solution",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 49,
+    "topic": "Childhood",
+    "task": 1,
+    "academic": "Line graph",
+    "general": "Formal letter",
+    "part": 0,
+    "mock": true,
+    "review": "weekly",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ],
+    "mockAcademic": "Line graph",
+    "mockGeneral": "Formal letter",
+    "mockEssay": "Opinion essay"
+  },
+  {
+    "day": 50,
+    "topic": "Education",
+    "task": 2,
+    "academic": "Two-part question",
+    "general": "Two-part question",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 51,
+    "topic": "Technology",
+    "task": 1,
+    "academic": "Bar chart",
+    "general": "Semi-formal letter",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 52,
+    "topic": "Transport",
+    "task": 2,
+    "academic": "Opinion essay",
+    "general": "Opinion essay",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 53,
+    "topic": "Nature",
+    "task": 1,
+    "academic": "Pie chart",
+    "general": "Informal letter",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 54,
+    "topic": "Jobs",
+    "task": 2,
+    "academic": "Discussion essay",
+    "general": "Discussion essay",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 55,
+    "topic": "Media",
+    "task": 1,
+    "academic": "Table",
+    "general": "Formal letter",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 56,
+    "topic": "Travel",
+    "task": 2,
+    "academic": "Advantages and disadvantages",
+    "general": "Advantages and disadvantages",
+    "part": 0,
+    "mock": true,
+    "review": "weekly",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ],
+    "mockAcademic": "Table",
+    "mockGeneral": "Formal letter",
+    "mockEssay": "Advantages and disadvantages"
+  },
+  {
+    "day": 57,
+    "topic": "Architecture",
+    "task": 1,
+    "academic": "Map",
+    "general": "Semi-formal letter",
+    "part": 3,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 58,
+    "topic": "Traditions",
+    "task": 2,
+    "academic": "Problem and solution",
+    "general": "Problem and solution",
+    "part": 1,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 59,
+    "topic": "Science",
+    "task": 1,
+    "academic": "Process",
+    "general": "Informal letter",
+    "part": 2,
+    "mock": false,
+    "review": "",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  },
+  {
+    "day": 60,
+    "topic": "Cities",
+    "task": 2,
+    "academic": "Two-part question",
+    "general": "Two-part question",
+    "part": 3,
+    "mock": false,
+    "review": "milestone",
+    "extras": [
+      "10 vocabulary items",
+      "5-minute grammar drill",
+      "Shadowing",
+      "3-minute idea drill"
+    ]
+  }
+]

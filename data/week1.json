@@ -1,0 +1,1090 @@
+{
+  "academic": {
+    "days": [
+      {
+        "day": 1,
+        "writing": [
+          {
+            "title": "City commuting patterns",
+            "instruction": "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "visual": {
+              "kind": "line",
+              "title": "How residents travelled to work",
+              "unit": "% of commuters",
+              "labels": [
+                "2000",
+                "2005",
+                "2010",
+                "2015",
+                "2020"
+              ],
+              "series": [
+                {
+                  "name": "Car",
+                  "values": [
+                    60,
+                    55,
+                    50,
+                    45,
+                    38
+                  ]
+                },
+                {
+                  "name": "Public transport",
+                  "values": [
+                    25,
+                    28,
+                    30,
+                    32,
+                    35
+                  ]
+                },
+                {
+                  "name": "Bicycle",
+                  "values": [
+                    15,
+                    17,
+                    20,
+                    23,
+                    27
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "speakingTitle": "Getting around your city",
+        "speaking": [
+          {
+            "part": 1,
+            "questions": [
+              "How do you usually travel around your city?",
+              "What do you enjoy about your journey?",
+              "How has your usual route changed?",
+              "Is there a form of transport you would like to try?"
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "commute",
+            "meaning": "travel regularly to work"
+          },
+          {
+            "term": "peak hours",
+            "meaning": "busiest travel times"
+          },
+          {
+            "term": "fare",
+            "meaning": "price of a journey"
+          },
+          {
+            "term": "cycle lane",
+            "meaning": "space reserved for bikes"
+          },
+          {
+            "term": "congestion",
+            "meaning": "overcrowded roads"
+          },
+          {
+            "term": "pedestrian",
+            "meaning": "person travelling on foot"
+          },
+          {
+            "term": "reliable",
+            "meaning": "dependable"
+          },
+          {
+            "term": "accessibility",
+            "meaning": "ease of reaching a place"
+          },
+          {
+            "term": "network",
+            "meaning": "connected system"
+          },
+          {
+            "term": "commuter pass",
+            "meaning": "ticket for repeated journeys"
+          }
+        ],
+        "grammar": "Compare two years using from, to and by. Check the difference between percent and percentage points.",
+        "shadowing": "My journey is shorter now because the buses run more often.",
+        "idea": "Develop one claim about urban mobility, add a reason and a specific example, then test a counterargument."
+      },
+      {
+        "day": 2,
+        "writing": [
+          {
+            "title": "Learning throughout a career",
+            "instruction": "Employers should give every employee time off to study new skills. To what extent do you agree or disagree? Give reasons and examples."
+          }
+        ],
+        "speakingTitle": "A skill you learned",
+        "speaking": [
+          {
+            "part": 2,
+            "questions": [
+              "Describe a practical skill you learned. Say what it was, who helped you, how you practised and explain why it mattered to you."
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "apprenticeship",
+            "meaning": "training alongside work"
+          },
+          {
+            "term": "mentor",
+            "meaning": "experienced adviser"
+          },
+          {
+            "term": "proficiency",
+            "meaning": "level of skill"
+          },
+          {
+            "term": "hands-on",
+            "meaning": "practical"
+          },
+          {
+            "term": "feedback",
+            "meaning": "comments on performance"
+          },
+          {
+            "term": "retrain",
+            "meaning": "learn a new occupation"
+          },
+          {
+            "term": "transferable",
+            "meaning": "useful in different contexts"
+          },
+          {
+            "term": "workload",
+            "meaning": "amount of work"
+          },
+          {
+            "term": "mastery",
+            "meaning": "high level of skill"
+          },
+          {
+            "term": "career break",
+            "meaning": "time away from employment"
+          }
+        ],
+        "grammar": "Rewrite three claims using should, could and might. Explain the change in certainty.",
+        "shadowing": "I made steady progress once I started practising every morning.",
+        "idea": "Develop one claim about work and learning, add a reason and a specific example, then test a counterargument."
+      },
+      {
+        "day": 3,
+        "writing": [
+          {
+            "title": "Visits to urban parks",
+            "instruction": "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "visual": {
+              "kind": "bar",
+              "title": "Annual visits to three parks",
+              "unit": "thousand visits",
+              "labels": [
+                "North Park",
+                "Riverside",
+                "Botanic Garden"
+              ],
+              "series": [
+                {
+                  "name": "2015",
+                  "values": [
+                    45,
+                    60,
+                    30
+                  ]
+                },
+                {
+                  "name": "2025",
+                  "values": [
+                    80,
+                    72,
+                    48
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "speakingTitle": "Access to green spaces",
+        "speaking": [
+          {
+            "part": 3,
+            "questions": [
+              "Why do some neighbourhoods have fewer parks?",
+              "How might a park change the local economy?",
+              "Should public gardens charge visitors?",
+              "How should cities balance new housing with green space?"
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "canopy",
+            "meaning": "overhead cover of leaves"
+          },
+          {
+            "term": "amenity",
+            "meaning": "useful local facility"
+          },
+          {
+            "term": "biodiversity",
+            "meaning": "variety of life"
+          },
+          {
+            "term": "habitat",
+            "meaning": "natural home"
+          },
+          {
+            "term": "footpath",
+            "meaning": "walking route"
+          },
+          {
+            "term": "preserve",
+            "meaning": "protect from loss"
+          },
+          {
+            "term": "recreation",
+            "meaning": "leisure activity"
+          },
+          {
+            "term": "accessible",
+            "meaning": "easy to reach"
+          },
+          {
+            "term": "allotment",
+            "meaning": "small garden plot"
+          },
+          {
+            "term": "urban planning",
+            "meaning": "design of towns and cities"
+          }
+        ],
+        "grammar": "Write four comparisons using fewer, less and more. Check countable nouns.",
+        "shadowing": "A small park can make a crowded street feel more welcoming.",
+        "idea": "Develop one claim about green spaces, add a reason and a specific example, then test a counterargument."
+      },
+      {
+        "day": 4,
+        "writing": [
+          {
+            "title": "Children and screen time",
+            "instruction": "Some people think parents should set strict limits on children’s screen time. Others believe children should learn to manage it themselves. Discuss both views and give your opinion."
+          }
+        ],
+        "speakingTitle": "Your digital routine",
+        "speaking": [
+          {
+            "part": 1,
+            "questions": [
+              "Which device do you use most often?",
+              "Do you prefer handwritten or digital notes?",
+              "When do you turn off your phone?",
+              "What technology did you use as a child?"
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "screen time",
+            "meaning": "time using a screen"
+          },
+          {
+            "term": "distraction",
+            "meaning": "diversion of attention"
+          },
+          {
+            "term": "privacy",
+            "meaning": "control over personal information"
+          },
+          {
+            "term": "digital literacy",
+            "meaning": "skill with digital tools"
+          },
+          {
+            "term": "habitual",
+            "meaning": "done regularly"
+          },
+          {
+            "term": "notification",
+            "meaning": "device alert"
+          },
+          {
+            "term": "moderation",
+            "meaning": "avoiding excess"
+          },
+          {
+            "term": "focused",
+            "meaning": "concentrating"
+          },
+          {
+            "term": "guidance",
+            "meaning": "advice or direction"
+          },
+          {
+            "term": "boundary",
+            "meaning": "limit"
+          }
+        ],
+        "grammar": "Join two short claims with although, then check subject–verb agreement.",
+        "shadowing": "I silence my phone when I need to concentrate.",
+        "idea": "Develop one claim about digital habits, add a reason and a specific example, then test a counterargument."
+      },
+      {
+        "day": 5,
+        "writing": [
+          {
+            "title": "Sources of household food",
+            "instruction": "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "visual": {
+              "kind": "pie",
+              "title": "Household food purchases by source, 2025",
+              "unit": "% of spending",
+              "labels": [
+                "Supermarkets",
+                "Local markets",
+                "Farm shops",
+                "Online"
+              ],
+              "series": [
+                {
+                  "name": "Share",
+                  "values": [
+                    45,
+                    30,
+                    15,
+                    10
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "speakingTitle": "A meal you remember",
+        "speaking": [
+          {
+            "part": 2,
+            "questions": [
+              "Describe a meal that you remember clearly. Say where you ate, who was there, what was served and explain why it was memorable."
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "seasonal",
+            "meaning": "grown at a particular time"
+          },
+          {
+            "term": "produce",
+            "meaning": "fresh fruit and vegetables"
+          },
+          {
+            "term": "staple",
+            "meaning": "regular basic food"
+          },
+          {
+            "term": "portion",
+            "meaning": "amount for one person"
+          },
+          {
+            "term": "harvest",
+            "meaning": "gather crops"
+          },
+          {
+            "term": "nutritious",
+            "meaning": "beneficial for health"
+          },
+          {
+            "term": "locally sourced",
+            "meaning": "obtained nearby"
+          },
+          {
+            "term": "affordable",
+            "meaning": "reasonably priced"
+          },
+          {
+            "term": "flavour",
+            "meaning": "taste"
+          },
+          {
+            "term": "recipe",
+            "meaning": "cooking instructions"
+          }
+        ],
+        "grammar": "Write three descriptions with a, an and the. Explain each choice.",
+        "shadowing": "What I remember most is the smell of the bread.",
+        "idea": "Develop one claim about food and farming, add a reason and a specific example, then test a counterargument."
+      },
+      {
+        "day": 6,
+        "writing": [
+          {
+            "title": "Museums after hours",
+            "instruction": "More museums are opening late in the evening. Do the advantages of this development outweigh the disadvantages?"
+          }
+        ],
+        "speakingTitle": "The role of the arts",
+        "speaking": [
+          {
+            "part": 3,
+            "questions": [
+              "Why do people value live performances?",
+              "Who should fund local cultural events?",
+              "How can museums reach younger audiences?",
+              "Does digitising art change its value?"
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "exhibition",
+            "meaning": "public display"
+          },
+          {
+            "term": "admission",
+            "meaning": "entry"
+          },
+          {
+            "term": "venue",
+            "meaning": "place for an event"
+          },
+          {
+            "term": "attendance",
+            "meaning": "number present"
+          },
+          {
+            "term": "curator",
+            "meaning": "person caring for a collection"
+          },
+          {
+            "term": "heritage",
+            "meaning": "inherited culture"
+          },
+          {
+            "term": "accessible",
+            "meaning": "easy to use or visit"
+          },
+          {
+            "term": "performance",
+            "meaning": "live presentation"
+          },
+          {
+            "term": "audience",
+            "meaning": "people watching"
+          },
+          {
+            "term": "funding",
+            "meaning": "financial support"
+          }
+        ],
+        "grammar": "Rewrite two passive sentences in the active voice. Keep the meaning.",
+        "shadowing": "Evening exhibitions make museums accessible to more workers.",
+        "idea": "Develop one claim about arts and culture, add a reason and a specific example, then test a counterargument."
+      },
+      {
+        "day": 7,
+        "writing": [
+          {
+            "title": "Participation in local activities",
+            "instruction": "Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "visual": {
+              "kind": "table",
+              "title": "Residents attending local activities",
+              "unit": "% of age group",
+              "labels": [
+                "18–29",
+                "30–49",
+                "50+"
+              ],
+              "series": [
+                {
+                  "name": "Workshops",
+                  "values": [
+                    24,
+                    32,
+                    44
+                  ]
+                },
+                {
+                  "name": "Sports",
+                  "values": [
+                    58,
+                    43,
+                    29
+                  ]
+                },
+                {
+                  "name": "Volunteering",
+                  "values": [
+                    19,
+                    27,
+                    41
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "title": "Keeping neighbourhoods connected",
+            "instruction": "Many city residents rarely meet their neighbours. What problems does this cause and what could local communities do to address them?"
+          }
+        ],
+        "speakingTitle": "Community and belonging",
+        "speaking": [
+          {
+            "part": 1,
+            "questions": [
+              "Where do people meet near your home?",
+              "Do you know your neighbours well?",
+              "Which local event do you enjoy?",
+              "Would you like to move to another area?"
+            ]
+          },
+          {
+            "part": 2,
+            "questions": [
+              "Describe a time someone in your community helped you. Say who helped, what happened, how you responded and why you remember it."
+            ]
+          },
+          {
+            "part": 3,
+            "questions": [
+              "What makes a community welcoming?",
+              "How has technology changed neighbourhood ties?",
+              "Should volunteering be compulsory at school?",
+              "How might cities reduce loneliness?"
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "neighbourhood",
+            "meaning": "local residential area"
+          },
+          {
+            "term": "volunteer",
+            "meaning": "unpaid helper"
+          },
+          {
+            "term": "initiative",
+            "meaning": "new project"
+          },
+          {
+            "term": "support network",
+            "meaning": "people who provide help"
+          },
+          {
+            "term": "isolation",
+            "meaning": "lack of social contact"
+          },
+          {
+            "term": "cooperation",
+            "meaning": "working together"
+          },
+          {
+            "term": "resident",
+            "meaning": "person living locally"
+          },
+          {
+            "term": "inclusion",
+            "meaning": "welcoming participation"
+          },
+          {
+            "term": "outreach",
+            "meaning": "making contact to offer help"
+          },
+          {
+            "term": "shared space",
+            "meaning": "place used together"
+          }
+        ],
+        "grammar": "Correct three sentences from your notebook and explain the pattern.",
+        "shadowing": "A familiar face can make a new neighbourhood feel like home.",
+        "idea": "Develop one claim about community life, add a reason and a specific example, then test a counterargument."
+      }
+    ]
+  },
+  "general": {
+    "days": [
+      {
+        "day": 1,
+        "writing": [
+          {
+            "title": "A change to your bus route",
+            "instruction": "Your local bus company plans to remove a stop. Write to the manager. Explain how you use the stop, describe who else would be affected and suggest an alternative."
+          }
+        ],
+        "speakingTitle": "Getting around your city",
+        "speaking": [
+          {
+            "part": 1,
+            "questions": [
+              "How do you usually travel around your city?",
+              "What do you enjoy about your journey?",
+              "How has your usual route changed?",
+              "Is there a form of transport you would like to try?"
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "commute",
+            "meaning": "travel regularly to work"
+          },
+          {
+            "term": "peak hours",
+            "meaning": "busiest travel times"
+          },
+          {
+            "term": "fare",
+            "meaning": "price of a journey"
+          },
+          {
+            "term": "cycle lane",
+            "meaning": "space reserved for bikes"
+          },
+          {
+            "term": "congestion",
+            "meaning": "overcrowded roads"
+          },
+          {
+            "term": "pedestrian",
+            "meaning": "person travelling on foot"
+          },
+          {
+            "term": "reliable",
+            "meaning": "dependable"
+          },
+          {
+            "term": "accessibility",
+            "meaning": "ease of reaching a place"
+          },
+          {
+            "term": "network",
+            "meaning": "connected system"
+          },
+          {
+            "term": "commuter pass",
+            "meaning": "ticket for repeated journeys"
+          }
+        ],
+        "grammar": "Compare two years using from, to and by. Check the difference between percent and percentage points.",
+        "shadowing": "My journey is shorter now because the buses run more often.",
+        "idea": "Develop one claim about urban mobility, add a reason and a specific example, then test a counterargument."
+      },
+      {
+        "day": 2,
+        "writing": [
+          {
+            "title": "Learning throughout a career",
+            "instruction": "Employers should give every employee time off to study new skills. To what extent do you agree or disagree? Give reasons and examples."
+          }
+        ],
+        "speakingTitle": "A skill you learned",
+        "speaking": [
+          {
+            "part": 2,
+            "questions": [
+              "Describe a practical skill you learned. Say what it was, who helped you, how you practised and explain why it mattered to you."
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "apprenticeship",
+            "meaning": "training alongside work"
+          },
+          {
+            "term": "mentor",
+            "meaning": "experienced adviser"
+          },
+          {
+            "term": "proficiency",
+            "meaning": "level of skill"
+          },
+          {
+            "term": "hands-on",
+            "meaning": "practical"
+          },
+          {
+            "term": "feedback",
+            "meaning": "comments on performance"
+          },
+          {
+            "term": "retrain",
+            "meaning": "learn a new occupation"
+          },
+          {
+            "term": "transferable",
+            "meaning": "useful in different contexts"
+          },
+          {
+            "term": "workload",
+            "meaning": "amount of work"
+          },
+          {
+            "term": "mastery",
+            "meaning": "high level of skill"
+          },
+          {
+            "term": "career break",
+            "meaning": "time away from employment"
+          }
+        ],
+        "grammar": "Rewrite three claims using should, could and might. Explain the change in certainty.",
+        "shadowing": "I made steady progress once I started practising every morning.",
+        "idea": "Develop one claim about work and learning, add a reason and a specific example, then test a counterargument."
+      },
+      {
+        "day": 3,
+        "writing": [
+          {
+            "title": "A shared garden",
+            "instruction": "Write to a neighbour who manages a shared garden. Describe your interest, explain when you could help and ask about joining."
+          }
+        ],
+        "speakingTitle": "Access to green spaces",
+        "speaking": [
+          {
+            "part": 3,
+            "questions": [
+              "Why do some neighbourhoods have fewer parks?",
+              "How might a park change the local economy?",
+              "Should public gardens charge visitors?",
+              "How should cities balance new housing with green space?"
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "canopy",
+            "meaning": "overhead cover of leaves"
+          },
+          {
+            "term": "amenity",
+            "meaning": "useful local facility"
+          },
+          {
+            "term": "biodiversity",
+            "meaning": "variety of life"
+          },
+          {
+            "term": "habitat",
+            "meaning": "natural home"
+          },
+          {
+            "term": "footpath",
+            "meaning": "walking route"
+          },
+          {
+            "term": "preserve",
+            "meaning": "protect from loss"
+          },
+          {
+            "term": "recreation",
+            "meaning": "leisure activity"
+          },
+          {
+            "term": "accessible",
+            "meaning": "easy to reach"
+          },
+          {
+            "term": "allotment",
+            "meaning": "small garden plot"
+          },
+          {
+            "term": "urban planning",
+            "meaning": "design of towns and cities"
+          }
+        ],
+        "grammar": "Write four comparisons using fewer, less and more. Check countable nouns.",
+        "shadowing": "A small park can make a crowded street feel more welcoming.",
+        "idea": "Develop one claim about green spaces, add a reason and a specific example, then test a counterargument."
+      },
+      {
+        "day": 4,
+        "writing": [
+          {
+            "title": "Children and screen time",
+            "instruction": "Some people think parents should set strict limits on children’s screen time. Others believe children should learn to manage it themselves. Discuss both views and give your opinion."
+          }
+        ],
+        "speakingTitle": "Your digital routine",
+        "speaking": [
+          {
+            "part": 1,
+            "questions": [
+              "Which device do you use most often?",
+              "Do you prefer handwritten or digital notes?",
+              "When do you turn off your phone?",
+              "What technology did you use as a child?"
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "screen time",
+            "meaning": "time using a screen"
+          },
+          {
+            "term": "distraction",
+            "meaning": "diversion of attention"
+          },
+          {
+            "term": "privacy",
+            "meaning": "control over personal information"
+          },
+          {
+            "term": "digital literacy",
+            "meaning": "skill with digital tools"
+          },
+          {
+            "term": "habitual",
+            "meaning": "done regularly"
+          },
+          {
+            "term": "notification",
+            "meaning": "device alert"
+          },
+          {
+            "term": "moderation",
+            "meaning": "avoiding excess"
+          },
+          {
+            "term": "focused",
+            "meaning": "concentrating"
+          },
+          {
+            "term": "guidance",
+            "meaning": "advice or direction"
+          },
+          {
+            "term": "boundary",
+            "meaning": "limit"
+          }
+        ],
+        "grammar": "Join two short claims with although, then check subject–verb agreement.",
+        "shadowing": "I silence my phone when I need to concentrate.",
+        "idea": "Develop one claim about digital habits, add a reason and a specific example, then test a counterargument."
+      },
+      {
+        "day": 5,
+        "writing": [
+          {
+            "title": "Dinner at your home",
+            "instruction": "Write to a friend inviting them for a meal. Explain the occasion, describe the food you plan to cook and ask about their preferences."
+          }
+        ],
+        "speakingTitle": "A meal you remember",
+        "speaking": [
+          {
+            "part": 2,
+            "questions": [
+              "Describe a meal that you remember clearly. Say where you ate, who was there, what was served and explain why it was memorable."
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "seasonal",
+            "meaning": "grown at a particular time"
+          },
+          {
+            "term": "produce",
+            "meaning": "fresh fruit and vegetables"
+          },
+          {
+            "term": "staple",
+            "meaning": "regular basic food"
+          },
+          {
+            "term": "portion",
+            "meaning": "amount for one person"
+          },
+          {
+            "term": "harvest",
+            "meaning": "gather crops"
+          },
+          {
+            "term": "nutritious",
+            "meaning": "beneficial for health"
+          },
+          {
+            "term": "locally sourced",
+            "meaning": "obtained nearby"
+          },
+          {
+            "term": "affordable",
+            "meaning": "reasonably priced"
+          },
+          {
+            "term": "flavour",
+            "meaning": "taste"
+          },
+          {
+            "term": "recipe",
+            "meaning": "cooking instructions"
+          }
+        ],
+        "grammar": "Write three descriptions with a, an and the. Explain each choice.",
+        "shadowing": "What I remember most is the smell of the bread.",
+        "idea": "Develop one claim about food and farming, add a reason and a specific example, then test a counterargument."
+      },
+      {
+        "day": 6,
+        "writing": [
+          {
+            "title": "Museums after hours",
+            "instruction": "More museums are opening late in the evening. Do the advantages of this development outweigh the disadvantages?"
+          }
+        ],
+        "speakingTitle": "The role of the arts",
+        "speaking": [
+          {
+            "part": 3,
+            "questions": [
+              "Why do people value live performances?",
+              "Who should fund local cultural events?",
+              "How can museums reach younger audiences?",
+              "Does digitising art change its value?"
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "exhibition",
+            "meaning": "public display"
+          },
+          {
+            "term": "admission",
+            "meaning": "entry"
+          },
+          {
+            "term": "venue",
+            "meaning": "place for an event"
+          },
+          {
+            "term": "attendance",
+            "meaning": "number present"
+          },
+          {
+            "term": "curator",
+            "meaning": "person caring for a collection"
+          },
+          {
+            "term": "heritage",
+            "meaning": "inherited culture"
+          },
+          {
+            "term": "accessible",
+            "meaning": "easy to use or visit"
+          },
+          {
+            "term": "performance",
+            "meaning": "live presentation"
+          },
+          {
+            "term": "audience",
+            "meaning": "people watching"
+          },
+          {
+            "term": "funding",
+            "meaning": "financial support"
+          }
+        ],
+        "grammar": "Rewrite two passive sentences in the active voice. Keep the meaning.",
+        "shadowing": "Evening exhibitions make museums accessible to more workers.",
+        "idea": "Develop one claim about arts and culture, add a reason and a specific example, then test a counterargument."
+      },
+      {
+        "day": 7,
+        "writing": [
+          {
+            "title": "A community workshop",
+            "instruction": "Write to the director of your community centre. Describe a workshop you could offer, explain how residents would benefit and request the facilities you need."
+          },
+          {
+            "title": "Keeping neighbourhoods connected",
+            "instruction": "Many city residents rarely meet their neighbours. What problems does this cause and what could local communities do to address them?"
+          }
+        ],
+        "speakingTitle": "Community and belonging",
+        "speaking": [
+          {
+            "part": 1,
+            "questions": [
+              "Where do people meet near your home?",
+              "Do you know your neighbours well?",
+              "Which local event do you enjoy?",
+              "Would you like to move to another area?"
+            ]
+          },
+          {
+            "part": 2,
+            "questions": [
+              "Describe a time someone in your community helped you. Say who helped, what happened, how you responded and why you remember it."
+            ]
+          },
+          {
+            "part": 3,
+            "questions": [
+              "What makes a community welcoming?",
+              "How has technology changed neighbourhood ties?",
+              "Should volunteering be compulsory at school?",
+              "How might cities reduce loneliness?"
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "neighbourhood",
+            "meaning": "local residential area"
+          },
+          {
+            "term": "volunteer",
+            "meaning": "unpaid helper"
+          },
+          {
+            "term": "initiative",
+            "meaning": "new project"
+          },
+          {
+            "term": "support network",
+            "meaning": "people who provide help"
+          },
+          {
+            "term": "isolation",
+            "meaning": "lack of social contact"
+          },
+          {
+            "term": "cooperation",
+            "meaning": "working together"
+          },
+          {
+            "term": "resident",
+            "meaning": "person living locally"
+          },
+          {
+            "term": "inclusion",
+            "meaning": "welcoming participation"
+          },
+          {
+            "term": "outreach",
+            "meaning": "making contact to offer help"
+          },
+          {
+            "term": "shared space",
+            "meaning": "place used together"
+          }
+        ],
+        "grammar": "Correct three sentences from your notebook and explain the pattern.",
+        "shadowing": "A familiar face can make a new neighbourhood feel like home.",
+        "idea": "Develop one claim about community life, add a reason and a specific example, then test a counterargument."
+      }
+    ]
+  }
+}
